@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+engine-token.txt
+*token*.txt
+backups/
+audit.log
+*.log
+local-config.*
+.env
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
